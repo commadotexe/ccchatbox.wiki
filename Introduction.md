@@ -1,5 +1,6 @@
 This wiki is for users who don't know anything about web development(this project's target audience).  
-It will contain small bits of web-development knowledge that will explain what some setting do, as well as why they behave the way they do.
+It will contain small bits of web-development knowledge that will explain what some setting do, as well as why they behave the way they do. 
+ 
 New pages will be added to it as new questions arise.
 
 One can learn the app just by reading the tooltips and playing around so reading this wiki is not mandatory. But it will help.  
